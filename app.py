@@ -21,7 +21,6 @@ st.markdown(page_bg, unsafe_allow_html=True)
 # En-tête avec image
 col1, col2 = st.columns([1, 3])
 with col1:
-    st.image("C:/Users/samba/Downloads/CANCER DU SEIN/Logo Msas paysage(14).jpg", width=200)
 
 with col2:
     st.title("🧠 Application de Prédiction du Cancer du Sein")
@@ -76,7 +75,7 @@ for feature, label in features.items():
 if st.button("🔍 Prédire"):
     input_array = np.array(user_input).reshape(1, -1)
     prediction = model.predict(input_array)[0]
-    st.image("C:/Users/samba/Downloads/CANCER DU SEIN/rose.jpg", width=200)
+    
     if prediction == 1:
         st.error("⚠️ La tumeur est probablement **maligne**.")
     else:
