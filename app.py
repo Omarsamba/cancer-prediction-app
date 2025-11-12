@@ -20,7 +20,6 @@ st.markdown(page_bg, unsafe_allow_html=True)
 
 # En-tête avec image
 col1, col2 = st.columns([1, 3])
-with col1:
 
 with col2:
     st.title("🧠 Application de Prédiction du Cancer du Sein")
